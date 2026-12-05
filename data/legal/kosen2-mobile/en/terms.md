@@ -183,32 +183,7 @@ Please send inquiries, reports, and requests for account deletion concerning the
 STP WORKS Co., Ltd.
 Email: support@stp.works
 
-## Article 23 (Special Provisions for Users Living Outside Japan)
+## Article 23 (Translations)
 
-1. Nothing in these Terms excludes or limits any of your rights that, under the laws of the country or region where you live, cannot be excluded or limited by contract (including the right to consumer guarantees and the right to ask for a refund or repair). Articles 4, 10, 13, 14, and 15 apply to the extent permitted by those laws.
-2. The Service is not directed at children under 13. If we learn that we have collected information from a child under 13 without the consent of their parent or guardian, we will delete that information.
-3. The Japanese version of these Terms is the original, and versions in other languages are translations for reference. However, if the laws of the country or region where you live require otherwise, those requirements will be followed.
-4. If you live in Taiwan, the provisions of the next Article apply to you in addition to the preceding paragraphs.
+These Terms are written in Japanese, and the Japanese version is the governing version. Versions in other languages are translations provided for reference only.
 
-## Article 24 (Special Provisions for Users Living in Taiwan)
-
-For users living in Taiwan ("Taiwan users" in this Article), the following applies, notwithstanding the other provisions of these Terms, in line with Taiwan's "Mandatory and Prohibited Provisions for Standard Form Contracts for Online Game Services" (網路連線遊戲服務定型化契約應記載及不得記載事項):
-
-1. **Our information**: Our name, representative, address, phone number, website, and email address are shown on our website's business information page (https://www.stp.works/kosen2-mobile/en/tokushoho/).
-2. **Minors**: If you are a Taiwan user who is a minor, please use the Service only after your legal guardian has read, understood, and agreed to the full text of these Terms. The same applies when these Terms are changed. We also show this, in Chinese, when the App starts and on the Store page.
-3. **Reviewing the Terms**: Taiwan users can review the full text of these Terms on our website before purchasing the App. We will not ask users to give up the period for reviewing the Terms.
-4. **Advertisements and Game Management Rules**: Advertisements we issue about the Service, and the Game Management Rules (遊戲管理規則) we set (rules on player names, criteria for measures, and so on), form part of these Terms. If there is any doubt about the meaning of these Terms, they will be interpreted in favor of the user.
-5. **Fees**: The App is a one-time-purchase app that you obtain by paying a price in the Store, and no additional fees arise within the App.
-6. **Cancellation of the contract**: Within 7 days of starting to use the Service, Taiwan users can cancel the contract under these Terms by notifying us in writing or by email, without giving any reason.
-7. **Age rating**: The App is rated Parental Guidance 15+ (輔導十五歲級) under Taiwan's Game Software Rating Regulations (遊戲軟體分級管理辦法).
-8. **Accounts and data transfer**: Accounts and data transfer codes are for the sole use of the user they belong to. Our staff will never ask you for your data transfer code. If you learn that your account has been used by a third party, please let us know at the address in Article 22. We will look into it and take the necessary measures.
-9. **Keeping and providing play history**: We will keep Taiwan users' play history (遊戲歷程: when and what game results were recorded) for at least 30 days and, if a user asks, provide it free of charge within 7 days of receiving the request. Even after the contract ends, we will keep the account and the data linked to it for at least 30 days. However, if the user asks for the account to be deleted, we will delete it as requested.
-10. **Use of data linked to the account**: Data linked to the account (electronic records, 電磁紀錄: game data such as your rating and play time) is managed by us, but Taiwan users have the right to use them within the Service (except for moving them outside the Service or earning income from them).
-11. **Maintenance**: We will announce scheduled maintenance in the App or on our website at least 7 days in advance (except for emergency maintenance).
-12. **Measures against violations**: When we take a measure under Article 10, we will notify you of it in the App. For a first violation, we will first ask you to correct it within a set period, and will restrict your use only if it is not corrected. Each restriction of use will last no more than 7 days. However, for serious violations, such as using unauthorized programs, attacking the Service, exploiting bugs, or repeating the same violation, we may end the contract immediately after notifying you. If our decision was wrong, we will cancel the measure and compensate you for any damage you suffered.
-13. **Appeals**: If Taiwan users have questions or objections about the Service, their account, or a measure, they can file an appeal at the address in Article 22 (accepted 24 hours a day). An appeal about a measure must be filed within 7 days, counting from the day after being notified of the measure. We will respond within 15 days of receiving the appeal.
-14. **Changes to the Terms**: Notwithstanding Article 17, when we change these Terms, we will make a public announcement in the App or on our website and notify users. Taiwan users can object within 15 days of receiving the notice, and if they object, the contract will be treated as having ended.
-15. **Ending the contract**: Taiwan users can end the contract at any time. For Taiwan users who have not connected to the Service for 1 year or more, we may end the contract after notifying them and giving a deadline of at least 15 days.
-16. **End of online features**: The notice under Article 13, Paragraph 3 will be given at least 30 days in advance.
-17. **Compensation for damages**: Notwithstanding Article 15, we will be liable in accordance with Taiwan's Consumer Protection Act and other laws.
-18. **Courts**: Article 21, Paragraph 2 does not prevent the application of Article 47 of Taiwan's Consumer Protection Act, or of Article 28, Paragraph 2 and Article 436-9 of Taiwan's Code of Civil Procedure.
