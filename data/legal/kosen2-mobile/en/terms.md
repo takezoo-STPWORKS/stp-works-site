@@ -29,11 +29,12 @@ The terms used in these Terms have the following meanings:
 1. If you are a minor, please obtain the consent of your parent or other legal guardian before agreeing to these Terms and using the Service.
 2. The App is purchased through the methods set by the Stores. Parents and guardians, please also use the parental control features provided by the Stores and by devices.
 3. If a minor purchases the App or uses the Service by falsely claiming to be an adult, or by falsely claiming to have a legal guardian's consent, it may not be possible to cancel that purchase or use.
+4. If a minor user or the minor's legal guardian cancels the purchase of the App on the grounds that the legal guardian did not consent, they may contact the Store operator, and may also contact us at the address in Article 22. When we receive such a request, we will guide them through the Store's refund procedure, or give a refund through the Store's features or by a method we specify.
 
 ## Article 4 (Purchase and Refunds)
 
 1. The App is a paid app. You pay the price set by the Store and obtain the App from the Store. Payment, settlement, and refunds are handled by the Store operator in accordance with the Store Terms.
-2. We do not receive payment information and cannot process refunds. If you would like a refund, please contact the Store operator in accordance with the Store Terms.
+2. If you would like a refund, please contact the Store operator in accordance with the Store Terms. We do not receive information about your means of payment (such as card numbers).
 3. After you purchase the App, refunds for your own reasons are not available, except as provided by law.
 
 ## Article 5 (License to Use)
@@ -70,8 +71,8 @@ The terms used in these Terms have the following meanings:
    7. Advertising, solicitation, or directing people to other services or websites (including URLs)
    8. Content that promotes crime, illegal drugs, or other illegal acts
    9. Content that infringes the trademark rights, copyrights, portrait rights, privacy, or other rights of any third party
-   10. Any other content similar to the items above that other users would find offensive, or that we reasonably determine is not suitable for the Service
-2. If we determine that a player name falls under the preceding paragraph, we may, without notifying you, change the player name or reset it to the default name, or remove that player name from the leaderboard. If a passphrase falls under the preceding paragraph, we may take the measures in Article 10.
+   10. Any other content similar to the items above
+2. If a player name falls under the preceding paragraph, we may reset the player name to the default name or stop showing that player name on the leaderboard. In that case, we may let you know in the App. You can contact us at the address in Article 22. If a passphrase falls under the preceding paragraph, we may take the measures in Article 10.
 3. You permit us, free of charge, to display, reproduce, and otherwise use your player name to the extent necessary for operating the Service (including the Steam version and the Nintendo Switch version) and for displaying the leaderboard.
 
 ## Article 9 (Prohibited Conduct)
@@ -92,20 +93,20 @@ When using the Service, you must not do any of the following:
 12. Infringing the intellectual property rights, privacy, reputation, or other rights or interests of us, other users, or any other third party
 13. Providing benefits to antisocial forces (such as organized crime groups)
 14. Violating these Terms, the Supplementary Rules, or the Store Terms
-15. Helping with any act that falls under any of the items above, or any act that is likely to fall under any of the items above
+15. Helping with any act that falls under any of the items above
 
 ## Article 10 (Measures Against Violations)
 
-1. If you violate these Terms, or if we reasonably determine that you may have violated them, we may take all or some of the following measures without prior notice:
+1. If you violate these Terms, we may, depending on the nature and seriousness of the violation, take all or some of the following measures without prior notice:
    1. A warning
-   2. Changing your player name, or resetting it to the default name
-   3. Removing you from the leaderboard, or correcting or deleting your rating or other game records
+   2. Resetting your player name to the default name
+   3. Removing you from the leaderboard, or correcting or deleting a rating or other game records obtained by improper means
    4. Suspending your use of all or part of the online features (with or without a fixed period)
    5. Deleting your account
-   6. Any other measures we consider necessary
-2. To decide whether there has been a violation and to take measures, we may review records of suspected cheating detected by the App, reports from other users, communication records, and similar information.
-3. If explaining the reasons would hinder the prevention of cheating, we may not explain the reasons for a measure in detail. If you have no idea why a measure was taken against you, you can contact us at the address in Article 22. When we receive such a request, we will review it, and if we determine that the measure was taken in error, we will cancel the measure or restore your records.
-4. Compensation for any damage you suffer because of measures under this Article is governed by Article 15. Even if we take measures under this Article, we will not refund the price of the App.
+2. If there is a suspected violation based on records of suspected cheating detected by the App or on reports from other users, we may, until our review is complete, withhold your display on the leaderboard or suspend your use of all or part of the online features for a fixed period. If the review finds no violation, we will promptly restore things as they were.
+3. To check whether there has been a violation and to take measures, we may review records of suspected cheating detected by the App, reports from other users, communication records, and similar information.
+4. When we take a measure, we will tell you, in the App or at your request, what the measure is and which provision of these Terms was violated. However, we may not explain matters whose disclosure would hinder the prevention of cheating, such as how cheating is detected. If you have no idea why a measure was taken against you, you can contact us at the address in Article 22. When we receive such a request, we will review it, and if the measure was taken in error, we will cancel the measure or restore your records.
+5. Compensation for any damage you suffer because of measures under this Article is governed by Article 15. If we take measures under this Article because you violated these Terms, we will not refund the price of the App. However, this does not apply if the measure was taken in error.
 
 ## Article 11 (Reporting)
 
@@ -119,15 +120,15 @@ You may publish images and videos that you capture of your gameplay on the inter
 
 ## Article 13 (Changes to, Interruption of, and Termination of the Service)
 
-1. We may change the content of the Service (including game balance adjustments and how the leaderboard is compiled) and update the App without notifying you in advance.
+1. We may change the content of the Service (including game balance adjustments and how the leaderboard is compiled) and update the App as needed, such as to improve the Service, fix bugs, prevent cheating, or maintain compatibility with the Steam and Nintendo Switch versions. When we make a change that significantly affects users, we will give notice in advance in the App or on our website. However, if it is unavoidable, such as for an urgent bug fix or to prevent cheating, we may give notice after the change.
 2. We may interrupt all or part of the Service without notifying you in advance in the following cases:
    1. When we carry out maintenance, inspection, or upgrades of the equipment for the Service
    2. When it is difficult to provide the Service because of fire, power outage, natural disaster, failure of communication lines, or other events beyond our control
    3. When an external service used for the Service (such as the Stores, or external servers for communication and data storage) stops, or changes its terms of provision
-   4. When we otherwise reasonably determine that an interruption is necessary for operational reasons
+   4. When there are other unavoidable reasons similar to those in the items above
 3. We may end all or part of the online features (including the feature for playing together with other users, the leaderboard, and the data transfer feature) after giving notice in the App or on our website at least 30 days in advance. However, in unavoidable cases, such as when an external service ends, we may shorten this period.
 4. Even after we end the online features under the preceding paragraph, we will make efforts so that the parts of the game that can be played without the online features remain available, to the extent possible.
-5. Compensation for any damage you suffer because of changes, interruptions, or termination under this Article is governed by Article 15. Even if there are changes, interruptions, or termination under this Article, we will not refund the price of the App.
+5. Compensation for any damage you suffer because of changes, interruptions, or termination under this Article is governed by Article 15. If we end the online features under Paragraph 3, we will not refund the price of the App. However, this does not apply if the termination is due to reasons attributable to us.
 6. We do not guarantee that the App will work on every device and operating system. The devices and operating systems on which the App works are shown on the App's page in the Stores and in other places.
 
 ## Article 14 (Disclaimer of Warranties and Handling of Defects)

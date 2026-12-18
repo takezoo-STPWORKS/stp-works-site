@@ -22,9 +22,10 @@ The App collects the following information.
 | Report information | When you report another player: that player's player name, that player's player ID (if you reported from the leaderboard), the reason for the report, where you made the report (leaderboard or room) and the room name, the date and time, and your player name | Your actions |
 | Records of deletion requests | When you ask for account deletion from the App: the date and time, your player name, device type, and App version | Your actions |
 | Inquiry information | Email address, the content of your inquiry, and your in-game ID and verification code | Email from you |
+| Information for measuring advertising effectiveness | Android version: advertising ID. iOS version: identifier for vendors (IDFV). Both: device model, OS version, language setting, IP address, the dates and times the App was installed and started, and information about the ad through which the App was obtained | Sent automatically by the App (using the system of Singular Labs, Inc. in Section 4) |
 
 The App does not send any information to us or to the companies in Section 4 until you agree to the Terms of Use and this Policy when you first start the App.
-The App does not collect your real name, address, phone number, date of birth, device location (GPS), contacts, photos, microphone or camera data, advertising ID, or device-specific identifiers. Payment for the App is handled by the stores (Google Play and the App Store), and we do not receive payment information.
+The App does not collect your real name, address, phone number, date of birth, device location (GPS), contacts, photos, microphone or camera data, or the iOS advertising identifier (IDFA). You can reset or delete the Android advertising ID in your device settings. If you delete it, the App does not collect the advertising ID. Payment for the App is handled by the stores (Google Play and the App Store), and we do not receive payment information.
 
 ## 2. Purposes of Use
 
@@ -38,8 +39,9 @@ We use the information we collect for the following purposes:
 6. To respond to inquiries and to confirm your identity
 7. To give important notices, such as changes to, interruption of, or termination of the Service
 8. To respond as required under laws and regulations
+9. To measure the effectiveness of our ads (to learn which ads led to the App being obtained)
 
-We do not use the information we collect for delivering advertising or for marketing. We also do not sell users' information.
+We do not use the information we collect for advertising tailored to your interests (targeted advertising). We also do not sell users' information and, except as described in Section 4, do not provide it for other companies' advertising.
 
 ## 3. Information Shown to Other Users
 
@@ -55,6 +57,7 @@ To provide the Service, we entrust the following companies with handling informa
 |---|---|---|---|
 | Microsoft Corporation (Azure PlayFab) | Player name, identifiers, game records (rating, play time, device type), records of suspected cheating, communication information, transfer information, records of operator measures, report information, records of deletion requests | Accounts, saving game records, leaderboard, data transfer when you change devices, receiving reports and deletion requests | United States / United States, and countries where Microsoft and its affiliates and subcontractors operate |
 | Exit Games Inc. (Photon Cloud) | Player name, game status while playing online (room, passphrase, stickers, actions), identifiers for communication, IP address | Communication for playing online together with other users | United States / Japan (we have specified servers in Japan) |
+| Singular Labs, Inc. (Singular) | Information for measuring advertising effectiveness | Measuring the effectiveness of our ads | United States / United States |
 
 In addition, the following are handled as features of the stores or of your device's operating system, in accordance with each company's own rules. We do not receive this information.
 
@@ -62,6 +65,8 @@ In addition, the following are handled as features of the stores or of your devi
 - Storage of the App's game records when you use your device's OS backup features (Android backup or iCloud Backup)
 
 In addition, if you allow it in your device settings, records of the App closing unexpectedly or not responding (such as the device model, OS version, and details of the crash) may reach us through Google or Apple. We use them only to investigate and fix bugs.
+
+To let the companies with which we place ads (Google LLC (United States) and X Corp. (United States)) determine whether the App was obtained through our ads, we may send them, through Singular, the Android advertising ID, IP address, device and OS type and version, country, and the dates and times the App was installed and started. These companies may match the information they receive with user information they hold. Their handling of the information is governed by their own privacy policies. We send the information only after confirming that these companies have obtained users' consent. We do not link information obtained through Singular to accounts for the Service.
 
 Other than as described above, we do not provide users' personal data to third parties without first obtaining users' consent, except where based on laws and regulations.
 
@@ -72,9 +77,10 @@ The companies in the preceding section are located outside Japan. Under the APPI
 | Company | Country | Personal information protection system of that country | Measures taken by the company |
 |---|---|---|---|
 | Microsoft Corporation | United States | There is no comprehensive federal law on personal information protection; instead, there are sector-specific federal laws and state laws (such as the California Consumer Privacy Act). For details, see the materials of Japan's Personal Information Protection Commission (https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/). | Under its contract with us (the Azure PlayFab terms of use), Microsoft acts as a processor that handles information only on our instructions, and takes security measures for the information. |
+| Singular Labs, Inc. | United States | Same as above | Under its contract with us, Singular acts as a processor that handles information only on our instructions, and takes security measures for the information. |
 | Exit Games Inc. | United States (the servers handling the information are in Japan) | Same as above | Under its contract with us (a data processing agreement), Exit Games acts as a processor that handles information only on our instructions, and takes security measures for the information. |
 
-We regularly check that these companies continue to take measures equivalent to those required under the APPI. You can ask the contact point in Section 13 for more detailed information about these measures.
+Through our contracts with these companies, we have established a system under which the companies continuously take measures equivalent to those required under the APPI (Article 28, Paragraph 1 of the APPI and Article 16 of its Enforcement Rules). We check at least once a year how these companies are carrying out the measures and whether there are any foreign systems that affect them. You can ask the contact point in Section 13 for information such as how the system is established, an outline of the measures taken by the companies, and how often and how we check them.
 
 ## 6. Sending Information to External Parties
 
@@ -86,6 +92,7 @@ To provide the Service, the App sends information from your device to the follow
 | Exit Games Inc. | Player name, game status while playing online, identifiers for communication, IP address | Communication for playing online together with other users |
 | Google LLC (Android version) | Request to show the review screen | Showing the store's review screen |
 | Apple Inc. (iOS version) | Request to show the review screen | Showing the store's review screen |
+| Singular Labs, Inc. | Information for measuring advertising effectiveness (Section 1) | Measuring the effectiveness of our ads (Singular handles the information only at our request) |
 
 ## 7. Retention Periods
 
@@ -99,6 +106,7 @@ To provide the Service, the App sends information from your device to the follow
 | Transfer information | Until the transfer is completed on the new device (deleted at that time). If you do not transfer, until the account is deleted |
 | Records of operator measures | Same period as "Records of suspected cheating" above |
 | Inquiry information | 3 years after we finish responding |
+| Information for measuring advertising effectiveness | For the period needed to measure advertising effectiveness (the period for which Singular keeps the information depends on our contract with Singular) |
 | Game records on your device | Until you delete the App, or until you ask for deletion of your account and data from the App (we cannot delete records on your device remotely) |
 
 If we end the online features of the Service, we will delete the information in this table that we keep (except inquiry information and records of measures taken under the Terms of Use) within 6 months after they end.
