@@ -21,12 +21,14 @@
     "image": "ball-scooping-friends",
     "description": "日本のお祭りなどで見かける「ボールすくい」と「射的」を融合した、オンライン協力プレイ可能なゲームです。すくったボールを射的の景品に向かって発射し、様々な景品やアイテムを獲得します。取ったアイテムによって、お金が増えたりイベントが発生したりします。",
     "release": [
-      "2025年5月2日（Steam）"
+      "2025年5月2日（Steam）",
+      "2026年11月26日（Nintendo Switch）"
     ],
     "price": "470円（$3.99）",
     "languages": "日本語 / 英語",
-    "platforms": "Steam",
-    "steamUrl": "https://store.steampowered.com/app/3604550/_/"
+    "platforms": "Steam / Nintendo Switch",
+    "steamUrl": "https://store.steampowered.com/app/3604550/_/",
+    "switchUrl": "https://store-jp.nintendo.com/item/software/D70010000136761"
   },
   {
     "id": "kosen3",
