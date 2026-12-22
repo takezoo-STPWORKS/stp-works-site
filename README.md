@@ -18,7 +18,7 @@ Wix から移行した静的サイト。**ゲーム情報は `data/games.json` �
 
 `/kosen2-mobile/<言語>/<ページ>/`（言語：`ja`・`en`・`zh-hant`／ページ：`terms`・`privacy`・`delete-account`・`tokushoho`・`support`）に出る。
 
-- 文面は `data/legal/kosen2-mobile/<言語>/*.md`。`terms`・`privacy` は `D:\smartphonePort\_docs\規約` の文書から本文だけを取り出したもの（`> 注：`・下書きの説明・付録を除く）。`delete-account` は `privacy.md` の `{#delete}` の節から自動で作る
+- 文面は `data/legal/kosen2-mobile/<言語>/*.md`。`terms`・`privacy` は 社内で管理している元の文書から本文だけを取り出したもの（`> 注：`・下書きの説明・付録を除く）。`delete-account` は `privacy.md` の `{#delete}` の節から自動で作る
 - **トップ・メニュー・サイトマップからリンクしない／全ページ noindex**（2026-11-10 ユーザー決定）
 - 元の文書の `【 】`（未決の所）は 2026-11-10 のユーザーの指示で埋めた・消した（手数料1,000円・制定日 2026-11-10・第12条の動画の扱いなど）。元の文書とはそこだけ違う
 - 見た目は `src/legal.css`、書き出しは `legal.mjs`
