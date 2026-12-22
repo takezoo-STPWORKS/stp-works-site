@@ -45,7 +45,7 @@ We do not use the information we collect for advertising tailored to your intere
 
 ## 3. Information Shown to Other Users
 
-1. Your player name, rating, and total play time are **shown on the leaderboard to all users of the App and of the other versions (the Steam version and the Nintendo Switch version).**
+1. Your player name and rating are **shown on the leaderboard to all users of the App and of the other versions (the Steam version and the Nintendo Switch version).** We record your total play time but do not show it on the leaderboard.
 2. Other users playing online with you (including users of the other versions) can see your player name, the stickers you send, and the game status.
 3. The name of a room for playing with a passphrase includes the passphrase. Passphrase rooms created in the App are not shown in the room list, but the passphrase may become known to other users through people who join the same room or through rooms created in the other versions. Please do not use your own or anyone else's personal information in your player name or passphrase.
 

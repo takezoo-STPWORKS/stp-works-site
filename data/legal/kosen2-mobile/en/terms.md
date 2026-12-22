@@ -22,7 +22,7 @@ The terms used in these Terms have the following meanings:
 4. "Player name": the name you set in the App, which is shown to other users.
 5. "Passphrase": a string of characters you set in the App so that you can play together with specific people.
 6. "The Steam version and the Nintendo Switch version": "Old Coin Pusher Friends 2" as we provide it for Steam and for Nintendo Switch.
-7. "Leaderboard": the ranking table, compiled and shown in common for the App and for the Steam version and the Nintendo Switch version, that lists player names, ratings, play time, and other information.
+7. "Leaderboard": the ranking table, compiled and shown in common for the App and for the Steam version and the Nintendo Switch version, that lists player names, ratings, and other information.
 
 ## Article 3 (Minors)
 
@@ -54,7 +54,7 @@ The terms used in these Terms have the following meanings:
 ## Article 7 (Online Features and Features Shared with the Steam Version and the Nintendo Switch Version)
 
 1. The Service includes a feature for playing together with other users in the same place over the internet, and a leaderboard. With these features, you also play together with users of the Steam version and the Nintendo Switch version and share the leaderboard with them.
-2. Your player name, rating, and play time are shown on the leaderboard to users of the App and of the Steam version and the Nintendo Switch version. Other users who are playing together with you can also see your player name, the stickers you send, and the game status.
+2. Your player name and rating are shown on the leaderboard to users of the App and of the Steam version and the Nintendo Switch version. Other users who are playing together with you can also see your player name, the stickers you send, and the game status.
 3. A passphrase can be used by any other user who knows it, and, because of how the Service works, it may become known to other users. Please do not use your own or anyone else's personal information in a passphrase or player name.
 4. To use the online features, you may need the latest version of the App specified by us. Because the App plays together with the Steam version and the Nintendo Switch version only when they are on the same version, you may need to update the App when those versions are updated.
 5. You are responsible for any communication charges. Depending on network conditions, you may be disconnected, or the results of your play may not be reflected.
