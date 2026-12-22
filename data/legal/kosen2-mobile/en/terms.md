@@ -29,7 +29,7 @@ The terms used in these Terms have the following meanings:
 1. If you are a minor, please obtain the consent of your parent or other legal guardian before agreeing to these Terms and using the Service.
 2. The App is purchased through the methods set by the Stores. Parents and guardians, please also use the parental control features provided by the Stores and by devices.
 3. If a minor purchases the App or uses the Service by falsely claiming to be an adult, or by falsely claiming to have a legal guardian's consent, it may not be possible to cancel that purchase or use.
-4. If a minor user or the minor's legal guardian cancels the purchase of the App on the grounds that the legal guardian did not consent, they may contact the Store operator, and may also contact us at the address in Article 22. When we receive such a request, we will guide them through the Store's refund procedure, or give a refund through the Store's features or by a method we specify.
+4. If a minor user or the minor's legal guardian cancels the purchase of the App on the grounds that the legal guardian did not consent, they may contact the Store operator, and may also contact us at the address in Article 22. When we receive such a request, we will guide them through the Store's refund procedure or, if the cancellation is valid, give a refund through the Store's features or by a method we specify.
 
 ## Article 4 (Purchase and Refunds)
 

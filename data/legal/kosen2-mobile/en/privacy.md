@@ -36,7 +36,7 @@ We use the information we collect for the following purposes:
 3. To compile and display the leaderboard shared by the App and the other versions (the Steam version and the Nintendo Switch version)
 4. To prevent, investigate, and respond to cheating and violations of the Terms of Use (including measures such as correcting ratings and suspending use)
 5. To investigate and fix bugs and to improve the Service
-6. To respond to inquiries and to confirm your identity
+6. To respond to inquiries (including handling refunds) and to confirm your identity
 7. To give important notices, such as changes to, interruption of, or termination of the Service
 8. To respond as required under laws and regulations
 9. To measure the effectiveness of our ads (to learn which ads led to the App being obtained)
