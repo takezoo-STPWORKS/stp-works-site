@@ -174,7 +174,7 @@ Even if any provision of these Terms is found invalid or unenforceable under law
 ## Article 21 (Governing Law and Courts)
 
 1. These Terms are governed by the laws of Japan.
-2. If a dispute arises between you and us in connection with the Service, the district court with jurisdiction over the location of our head office will be the court of first instance with exclusive jurisdiction by agreement.
+2. If a dispute arises between you and us in connection with the Service, the Tokyo District Court will be the court of first instance with exclusive jurisdiction by agreement.
 3. The preceding two paragraphs do not prevent users living outside Japan from being protected by provisions of the laws of their country or region that cannot be excluded by contract, or from filing a lawsuit in the courts of that country or region.
 
 ## Article 22 (Contact)
