@@ -13,7 +13,7 @@ const APPS = {
     langs: {
       ja: {
         htmlLang: "ja", label: "日本語",
-        app: "古銭プッシャーフレンズ2（Android・iOS 版）",
+        app: "古銭プッシャーフレンズ弐（Android・iOS 版）",
         pages: { terms: "利用規約", privacy: "プライバシーポリシー", "delete-account": "アカウントとデータの削除", tokushoho: "特定商取引法に基づく表記", support: "サポート" },
         fromPrivacy: (a) => `この内容は${a}の第8項と同じです。`,
         langNav: "言語", docNav: "このアプリの規約など",
